@@ -70,40 +70,18 @@ Gained a strong foundation in Artificial Intelligence and Machine Learning, incl
 
 <p><strong><a href="#project1">Project 1:</a></strong>Hospital Bed Occupancy Forecasting (Time-Series ML)</p>
 
-<p><strong><a href="#project2">Project 2:</a></strong> &lt;!-- Add project title → --&gt;</p>
-
-
-
-<p><em>(You can add more projects as needed)</em></p>
 
 </div>
 
 <!-- Project 1 -->
 <h3 id="project1">Project 1: Hospital Bed Occupancy Forecasting (Time-Series ML)</h3>
 <p>
-  This project involved designing and developing a basic functional module using the core concepts taught in the course.
-  It focused on understanding requirements, creating structured code, and implementing key features.
+  Designed and developed a time-series machine learning solution to predict ICU and General Ward occupancy rates, enabling optimized nurse staffing, bed allocation, and patient triage. The project involved data preprocessing, exploratory data analysis, feature engineering, model development, and creating an interactive Streamlit dashboard for visualizing occupancy trends and forecasts.
 </p>
 <p>
   <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
 
-<!-- Project 2 -->
-<h3 id="project2">Project 2: <!-- Add Project Title --></h3>
-<p>
-  This project expanded on intermediate concepts and required integrating multiple components to build a more complete solution.
-  It enhanced understanding of UI/UX design, modular coding, and testing.
-</p>
-<p>
-  <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
-</p>
-
-<!-- Project 3 -->
-<h3 id="project3">Project 3: <!-- Add Project Title --></h3>
-<p>
-  The final project showcased the practical application of all concepts learned throughout the course.  
-  It required planning, building, optimizing, and documenting a complete real-world project.
-</p>
 <p>
   <a href="<!-- Add link to full report -->" target="_blank"><strong>→ View Full Project Report</strong></a>
 </p>
@@ -121,9 +99,7 @@ Gained a strong foundation in Artificial Intelligence and Machine Learning, incl
 ## **Learnings from LST and SST**
 
 <!-- add your experiences over here -->
-> _This is a placeholder. Replace the text below with your personal learning from LST and SST sessions summary._
-LST and SST sessions helped me....
----
+> _The LST sessions helped me develop essential life skills such as effective communication, teamwork, problem-solving, time management, leadership, adaptability, and professional ethics. I also learned the importance of self-confidence, emotional intelligence, and maintaining a positive attitude while working in teams and handling real-world challenges.
 
 ## **Community Services**
 
