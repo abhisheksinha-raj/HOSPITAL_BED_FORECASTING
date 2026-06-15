@@ -18,22 +18,22 @@
 
 <h2 style = "color:#333;"> Student Details </h2>
 <div align = "left" style ="margin: 20px; font-size: 16px;">
-    <p><strong>Name:</strong> <Abhishek Raj> </p>
-    <p><strong>Email ID:</strong> <abhi.yashsinha2003@gmail.com> </p>
-    <p><strong>College Name:</strong> <KR mangalam university> </p>
-    <p><strong>Branch/Specialization :</strong> <Computer science> </p>
-    <p><strong>College ID:</strong> <2301010111> </p>
+    <p><strong>Name:</strong> Abhishek Raj </p>
+    <p><strong>Email ID:</strong> abhi.yashsinha2003@gmail.com </p>
+    <p><strong>College Name:</strong> KR mangalam university </p>
+    <p><strong>Branch/Specialization :</strong> Computer science </p>
+    <p><strong>College ID:</strong> 2301010111 </p>
 </div>
 
 <hr style="border: 0; border-top: 1px solid #ccc; width: 80%;" />
 
 <h2 style="color:#333;"> Course Details </h2>
 <div align="left" style="margin: 20px; font-size: 16px;">
-    <p><strong>Course Opted:</strong> <!--- Add your course name---> </p>
-    <p><strong>Instructor Name:</strong> <!--- Add your instructor name---> </p>
+    <p><strong>Course Opted:</strong> AI ML </p>
+    <p><strong>Instructor Name:</strong> Gaurav Patel</p>
 </div>
 <div align="left" style="margin: 20px; font-size: 16px;">
-    <p><strong>Duration:</strong> <!--- Durations in months---> </p>
+    <p><strong>Duration:</strong> 6 months</p>
 
 <hr style="border: 0; border-top: 1px solid #ccc; width: 80%;" />
 
@@ -63,27 +63,23 @@
 
 ## Overall Learning 
 
-> _This is a placeholder. Replace the text below with your personal learning summary._
-During this course, I learned the fundamentals of web development and project design.
-I gained hands-on experience with HTML, CSS, JavaScript and strengthened my skills in 
-problem-solving, teamwork, documentation, and delivering real-world project solutions.
-
+Gained a strong foundation in Artificial Intelligence and Machine Learning, including data preprocessing, exploratory data analysis, supervised and unsupervised learning, model evaluation, and deployment. Developed hands-on experience with Python, Pandas, NumPy, Scikit-learn, and visualization libraries while building real-world projects involving predictive analytics and time-series forecasting. Improved problem-solving, analytical thinking, and the ability to apply ML techniques to practical business and healthcare problems.
 
 <h2 style="color:#333;"> Projects Completed </h2>
 <div align="left" style="margin: 20px; font-size: 16px;">
 
-<p><strong><a href="#project1">Project 1:</a></strong> &lt;!-- Add project title → --&gt;</p>
+<p><strong><a href="#project1">Project 1:</a></strong>Hospital Bed Occupancy Forecasting (Time-Series ML)</p>
 
 <p><strong><a href="#project2">Project 2:</a></strong> &lt;!-- Add project title → --&gt;</p>
 
-<p><strong><a href="#project3">Project 3:</a></strong> &lt;!-- Add project title → --&gt;</p>
+
 
 <p><em>(You can add more projects as needed)</em></p>
 
 </div>
 
 <!-- Project 1 -->
-<h3 id="project1">Project 1: <!-- Add Project Title --></h3>
+<h3 id="project1">Project 1: Hospital Bed Occupancy Forecasting (Time-Series ML)</h3>
 <p>
   This project involved designing and developing a basic functional module using the core concepts taught in the course.
   It focused on understanding requirements, creating structured code, and implementing key features.
