@@ -1,3 +1,4 @@
+
 # Hospital Bed Occupancy Forecasting (ICU & General Ward)
 
 **Domain:** Healthcare Operations & Assistive Tech
@@ -142,3 +143,6 @@ alert level with a recommended action:
 This project uses **synthetic data only** and is intended as a
 methodology / portfolio demonstration. The alert thresholds and staffing
 ratios are illustrative defaults, not clinical guidance.
+
+# ABHISHEK-RAJ-g37-ai-ml
+>>>>>>> 84063a376440df2554b5c1d388d3024be1ed7e5d
